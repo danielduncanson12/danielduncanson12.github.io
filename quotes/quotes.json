@@ -31,7 +31,7 @@
     },
     {
         "quote": "The struggle itself towards the heights is enough to fill a man's heart.\nOne must imagine Sisyphus happy.",
-        "author": "Albert Camus",
+        "author": "The Myth of Sisyphus by Albert Camus",
         "type": "contemplation"
     },
     {
@@ -71,12 +71,62 @@
     },
     {
         "quote": "Lightly child, lightly. Learn to do everything lightly.\nYes, feel lightly even though you’re feeling deeply.\nJust lightly let things happen and lightly cope with them.\n\nI was so preposterously serious in those days, such a humorless little prig.\nLightly, lightly – it’s the best advice ever given me.\n...\n\nSo throw away your baggage and go forward.\nThere are quicksands all about you, sucking at your feet,\ntrying to suck you down into fear and self-pity and despair.\nThat’s why you must walk so lightly.\nLightly my darling,\non tiptoes and no luggage,\nnot even a sponge bag,\ncompletely unencumbered.",
-        "author": "Aldous Huxley",
+        "author": "Island by Aldous Huxley",
         "type": "passage"
     },
     {
         "quote": "It is no measure of health to be well adjusted to a profoundly sick society",
         "author": "Jiddu Krishnamurti",
         "type": "proverb"
+    },
+    {
+        "quote": "All real living is meeting",
+        "author": "Martin Buber",
+        "type": "quote"
+    },
+    {
+        "quote": "Essentially, all models are wrong, but some are useful",
+        "author": "George E. P. Box",
+        "type": "quote"
+    },
+    {
+        "quote": "A man who suffers before it is necessary, suffers more than is necessary.",
+        "author": "Seneca",
+        "type": "quote"
+    },
+    {
+        "quote": "A wise man once said nothing at all",
+        "author": "Drake",
+        "type": "line of wisdom"
+    },
+    {
+        "quote": "Is there anything more dangerous than dissatisfied and irresponsible gods who don't know what they want",
+        "author": "Sapiens by Yuval Noah Harari",
+        "type": "quote"
+    },
+    {
+        "quote": "If you don’t think representation matters, you’re probably well-represented.",
+        "author": "Bernice King",
+        "type": "tweet"
+    },
+    {
+        "quote": "You're never so ready to forget yourself as when you are happy. Happiness releases you from self. It is suffering and pain and misery that tie you to the self.",
+        "author": "Awareness by Anthony de Mello",
+        "type": "passage"
+    },
+    {
+        "quote": "You will never be happy if you continue to search for what happiness consists of. You will never live if you are looking for the meaning of life.",
+        "author": "Albert Camus",
+        "type": "quote"
+    },
+    {
+        "quote": "There are two ways to be rich: One is by acquiring much, and the other is by desiring little.",
+        "author": "Jackie French Koller",
+        "type": "quote"
+    },
+    {
+        "quote": "How lucky I am to have something that makes saying goodbye so hard",
+        "author": "Pooh Bear",
+        "type": "misquote"
     }
 ]
